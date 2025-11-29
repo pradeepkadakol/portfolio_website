@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Portfolio — pradeepkadakol</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+  <meta name="description" content="Frontend developer portfolio — clean, creative, responsive." />
+</head>
+<body>
+  <div class="bg-animations" aria-hidden="true">
+    <div class="blob b1"></div>
+    <div class="blob b2"></div>
+    <div class="blob b3"></div>
+    <canvas id="particle-canvas"></canvas>
+  </div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="#hero">Pradeep Kadakol</a>
+
+      <nav class="nav" aria-label="Main navigation">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="header-right">
+        <div class="socials">
+          <a href="" target="_blank" aria-label="GitHub" rel="noopener">
+            <img src="images/github.svg" alt="GitHub"/>
+          </a>
+          <a href="https://www.linkedin.com/" target="_blank" aria-label="LinkedIn" rel="noopener">
+            <img src="images/linkedin.svg" alt="LinkedIn"/>
+          </a>
+        </div>
+        <button class="cta icon-btn" id="themeToggle" aria-pressed="false">Toggle</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="hero" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <h1>Hi, I'm <span class="accent">Pradeep Kadakol</span><br/>Full-stack Developer</h1>
+          <p class="lead">I build beautiful, accessible, and performant web interfaces. Currently studying at Maharaja Institute of Technology Thandavapura, Mysore.</p>
+
+          <div class="hero-actions">
+            <a class="btn primary" href="#projects">See my work</a>
+            <a class="btn ghost" href="#contact">Contact me</a>
+          </div>
+
+          <ul class="contact-meta mt-12">
+            <li><strong>Email:</strong> <span id="email">pradeepkadakol144@gmail.com</span></li>
+            <li><strong>Phone:</strong> <span id="phone">+919353043661</span></li>
+            <li><strong>College:</strong> Maharaja Institute of Technology Thandavapura, Mysore</li>
+          </ul>
+
+          <div class="skill-logos">
+            <div class="logos">
+              <img src="images/html5.svg" alt="HTML5" title="HTML5" />
+              <img src="images/css3.svg" alt="CSS3" title="CSS3" />
+              <img src="images/javascript.jpg" alt="JavaScript" title="JavaScript" />
+              <img src="images/react.svg" alt="React" title="React" />
+              <img src="images/python.jpg" alt="Python" title="Python" />
+            </div>
+          </div>
+        </div>
+
+        <!-- profileCard is present so profile tilt JS has an element to attach to -->
+        <div id="profileCard" class="hero-image" aria-hidden="true" tabindex="-1">
+          <img src="images/myphoto.jpg" alt="portrait illustration" />
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section about">
+      <div class="container">
+        <h2>About me</h2>
+        <p>I'm a passionate Full-stack developer focused on building modern, responsive and accessible user experiences using HTML, CSS and JavaScript. I enjoy turning ideas into delightful interfaces and constantly learning new techniques.</p>
+
+        <div class="cards">
+          <div class="card">
+            <h3>Experience</h3>
+            <p>Worked on multiple class & college projects; strong foundation in responsive design and JS interactivity.</p>
+          </div>
+
+          <div class="card">
+            <h3>Education</h3>
+            <table>
+              <tr>
+                <td><p>Maharaja Institute of Technology Thandavapura, Mysore<br>B.E. Computer Science and Engineering (current)</p></td>
+              </tr>
+              <tr>
+                <td><p>SPDCL Composite Residential PU College Chandargi, Belagavi<br>Class XII - 90.00%</p></td>
+              </tr>
+              <tr>
+                <td><p>VDS High School K Chandargi, Belagavi<br>Class X - 95.36%</p></td>
+              </tr>
+            </table>
+          </div>
+
+          <div class="card">
+            <h3>Interests</h3>
+            <p>UI design, animations, performance optimization, progressive web apps.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="section projects">
+      <div class="container">
+        <h2>Selected Projects</h2>
+        <p class="muted">A curated selection of projects that demonstrate frontend skills and creative design.</p>
+
+        <div class="project-grid">
+          <article class="project-card" data-title="farmer online management system" data-desc="Database design ">
+            <img src="images/project-1.jpg" alt="Project 1 screenshot" />
+            <div class="project-body">
+              <h3>farmer online management system</h3>
+              <p>The Farm Management System is a web-based application designed to help farmers efficiently manage crop data, daily activities, and agricultural resources.
+                 It provides secure login, centralized data storage, and a user-friendly interface built using Python Flask, MySQL, HTML, CSS, and JavaScript</p>
+              <div class="project-tags"><span>HTML</span><span>CSS</span><span>JS</span><span>SQL</span></div>
+              <div class="project-actions"><a target="_blank" rel="noopener" href="#">Live</a> <a target="_blank" rel="noopener" href="#">Code</a></div>
+            </div>
+          </article>
+
+          <article class="project-card" data-title="Portfolio Template" data-desc="Clean single-page portfolio template with smooth scroll and theme toggle.">
+            <img src="images/project-2.jpg" alt="Project 2 screenshot" />
+            <div class="project-body">
+              <h3>Portfolio Template</h3>
+              <p>Clean single-page portfolio template with smooth scroll and theme toggle.The site includes dedicated sections for projects, skills, contact, and an animated hero banner to highlight my profile.
+ It is built using HTML, CSS, and JavaScript with optimized performance, accessibility, and clean UI design principles.
+               </p>
+              <div class="project-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Accessibility</span></div>
+              <div class="project-actions"><a target="_blank" rel="noopener" href="#">Live</a> <a target="_blank" rel="noopener" href="#">Code</a></div>
+            </div>
+          </article>
+
+          <article class="project-card highlight" data-title="Animated Landing" data-desc="Landing page with subtle motion and careful typography.">
+            <img src="images/project-3.png" alt="Project 3 screenshot" />
+            <div class="project-body">
+              <h3>K-Mail</h3>
+              <p>The project includes secure authentication, structured inbox views, and an intuitive interface for smooth communication.It allows users to compose, delete, and sort emails efficiently, ensuring a streamlined workflow.Built using clean UI principles and optimized logic, the system focuses on reliability, usability, and responsiveness</p>
+              <div class="project-tags"><span>HTML</span><span>CSS</span><span>JS</span></div>
+              <div class="project-actions"><a target="_blank" rel="noopener" href="#">Live</a> <a target="_blank" rel="noopener" href="#">Code</a></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="section skills">
+      <div class="container">
+        <h2>Skills</h2>
+        <div class="skills-grid">
+          <!-- skill items (unchanged) -->
+          <div class="skill" data-delay="0">
+            <div class="skill-header"><img src="images/html5.svg" alt="HTML5 logo"><h4>HTML</h4></div>
+            <div class="bar" role="progressbar" aria-valuemin="0" aria-valuemax="100"><span data-value="90" aria-valuenow="0"></span></div>
+          </div>
+
+          <div class="skill" data-delay="80">
+            <div class="skill-header"><img src="images/css3.svg" alt="CSS3 logo"><h4>CSS</h4></div>
+            <div class="bar" role="progressbar" aria-valuemin="0" aria-valuemax="100"><span data-value="85" aria-valuenow="0"></span></div>
+          </div>
+
+          <div class="skill" data-delay="160">
+            <div class="skill-header"><img src="images/javascript.jpg" alt="JavaScript logo"><h4>JavaScript</h4></div>
+            <div class="bar" role="progressbar" aria-valuemin="0" aria-valuemax="100"><span data-value="78" aria-valuenow="0"></span></div>
+          </div>
+
+          <div class="skill" data-delay="240">
+            <div class="skill-header"><img src="images/react.svg" alt="React logo"><h4>React</h4></div>
+            <div class="bar" role="progressbar" aria-valuemin="0" aria-valuemax="100"><span data-value="55" aria-valuenow="0"></span></div>
+          </div>
+
+          <div class="skill" data-delay="320">
+            <div class="skill-header"><img src="images/python.jpg" alt="Python logo"><h4>Python</h4></div>
+            <div class="bar" role="progressbar" aria-valuemin="0" aria-valuemax="100"><span data-value="60" aria-valuenow="0"></span></div>
+          </div>
+
+          <div class="skill" data-delay="400">
+            <div class="skill-header"><img src="images/java.jpg" alt="Java logo"><h4>Java</h4></div>
+            <div class="bar" role="progressbar" aria-valuemin="0" aria-valuemax="100"><span data-value="50" aria-valuenow="0"></span></div>
+          </div>
+
+          <div class="skill" data-delay="480">
+            <div class="skill-header"><img src="images/c.jpg" alt="C logo"><h4>C</h4></div>
+            <div class="bar" role="progressbar" aria-valuemin="0" aria-valuemax="100"><span data-value="65" aria-valuenow="0"></span></div>
+          </div>
+
+          <div class="skill" data-delay="560">
+            <div class="skill-header"><img src="images/cpp.jpg" alt="C++ logo"><h4>C++</h4></div>
+            <div class="bar" role="progressbar" aria-valuemin="0" aria-valuemax="100"><span data-value="55" aria-valuenow="0"></span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact">
+      <div class="container">
+        <h2>Contact</h2>
+        <p>Prefer email? Use the contact details above or send a message below.</p>
+
+        <form id="contactForm" class="contact-form" action="https://formspree.io/f/placeholder" method="POST">
+          <div class="grid-2">
+            <input name="name" placeholder="Your full name" required />
+            <input name="email" placeholder="Your email" required />
+          </div>
+          <textarea name="message" placeholder="Message" rows="6" required></textarea>
+          <div class="form-actions">
+            <button type="submit" class="btn primary">Send message</button>
+            <a class="btn ghost" href="mailto:pradeepkadakol144@gmail.com">Email me</a>
+          </div>
+        </form>
+
+        <div class="contact-cards">
+          <div class="card small"><h4>Email</h4><p id="card-email">pradeepkadakol144@gmail.com</p></div>
+          <div class="card small"><h4>Phone</h4><p id="card-phone">+919353043661</p></div>
+          <div class="card small"><h4>Location</h4><p>Mysore, India</p></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> Pradeep Kadakol. College: Maharaja Institute of Technology Thandavapura, Mysore</p>
+    </div>
+  </footer>
+
+  <!-- Project modal (added so JS modal code has HTML to operate on) -->
+  <div id="projectModal" class="modal" role="dialog" aria-hidden="true">
+    <div class="modal-content" role="document">
+      <button class="modal-close" aria-label="Close">&times;</button>
+      <h3 id="modalTitle"></h3>
+      <p id="modalDesc"></p>
+      <div class="modal-links" style="margin-top:12px;">
+        <a href="#" target="_blank" rel="noopener">Live</a>
+        <a href="#" target="_blank" rel="noopener">Code</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
